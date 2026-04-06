@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingredia | A Feast for Every Occasion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Browsing View -->
+        <main id="home-view" class="view active">
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="logo">
+                        <h1>Ingredia</h1>
+                        <p>Fine Dining & Hotel</p>
+                    </div>
+                    <nav class="top-nav">
+                        <a href="#">MENU</a>
+                        <a href="#">ABOUT</a>
+                        <a href="#">RESERVATIONS</a>
+                    </nav>
+                    <button class="my-order-btn">MY ORDER <span class="order-count">0</span></button>
+                </div>
+                
+                <div class="hero">
+                    <h2>A Feast for Every <em>Occasion</em></h2>
+                    <p>Authentic flavours crafted with care — order from our curated menu</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-val">60+</span>
+                            <span class="stat-label">DISHES</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-val">4.8★</span>
+                            <span class="stat-label">RATING</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-val">30min</span>
+                            <span class="stat-label">AVG. SERVE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-nav-wrapper">
+                    <nav class="category-nav" id="category-nav">
+                        <!-- Rendered by JS -->
+                    </nav>
+                </div>
+            </header>
+
+            <section class="menu-section">
+                <div class="container">
+                    <h3 class="section-title" id="current-category-title">Biryani & Rice</h3>
+                    <div class="recipe-grid" id="recipe-grid">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="main-footer">
+                <p>&copy; 2026 The Grand Spice - Neyveli, Tamil Nadu - All Rights Reserved</p>
+            </footer>
+        </main>
+
+        <!-- Recipe Details View -->
+        <main id="recipe-view" class="view">
+            <header class="detail-header">
+                <button id="back-btn" class="back-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Back to Menu
+                </button>
+                <div class="spacer"></div>
+            </header>
+            
+            <article class="recipe-content">
+                <div class="recipe-hero">
+                    <div class="recipe-title-wrapper">
+                        <h1 id="detail-title">CHICKEN QUESADILLAS</h1>
+                        <p class="recipe-author" id="detail-author">Submitted by Marg (CaymanDesigns)</p>
+                        <p class="recipe-description" id="detail-description">Description goes here</p>
+                    </div>
+                    <img id="detail-image" src="" alt="Recipe Image" class="recipe-main-image">
+                    
+                    <div class="recipe-meta">
+                        <div class="meta-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <span>Ready In: <strong id="detail-time">20mins</strong></span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            <span>Serves: <strong id="detail-serves">10</strong></span>
+                        </div>
+                        <div class="meta-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                            <span>Ingredients: <strong id="detail-ing-count">4</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-body">
+                    <section class="directions-section">
+                        <h2>DIRECTIONS</h2>
+                        <ol id="detail-directions">
+                            <!-- Rendered by JS -->
+                        </ol>
+                    </section>
+                    <section class="ingredients-section">
+                        <h2>INGREDIENTS</h2>
+                        <ul id="detail-ingredients">
+                            <!-- Rendered by JS -->
+                        </ul>
+                    </section>
+                </div>
+            </article>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
